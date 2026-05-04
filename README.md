@@ -248,4 +248,4 @@ Documentación interactiva: http://localhost:3000/api/docs
 
 ---
 
-> Proyecto desarrollado como evidencia de práctica para el programa de Análisis y Desarrollo de Software (ADSO).
+
