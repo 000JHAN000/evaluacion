@@ -1,0 +1,50 @@
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+node_modules/
+
+# Build outputs
+backend/dist/
+frontend/dist/
+dist/
+out-tsc/
+.tmp/
+
+# Environment variables (except example)
+backend/.env
+frontend/.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Tests
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+
+# Angular
+.angular/
+
+# Docker
+postgres-data/
+redis-data/
+
+# Misc
+*.log

@@ -1,0 +1,4 @@
+export enum TipoGarantia {
+  SIN_GARANTIA = 'SIN_GARANTIA',
+  GARANTIA_TARJETA = 'GARANTIA_TARJETA',
+}
